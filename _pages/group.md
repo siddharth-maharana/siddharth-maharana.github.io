@@ -67,7 +67,8 @@ Students in the group have the opportunity to participate in every stage of an i
 ### PhD Students
 
 Over the next few years, I am looking for prospective PhD students to work on research projects in areas including:
-</Instrumentation:> 
+
+<Instrumentation:> 
 - Astronomical instrumentation for 2-4 meter class telescopes spanning 
   - Instrument design, including optical and optomechanical design
   - Fiber-fed spectroscopy
