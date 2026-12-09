@@ -60,6 +60,7 @@ Applications in Astrophysics
 - Neeraj Dapurkar — Fergusson College, Pune (2020)
 - Poorva Bhalerao — Cummins College, Pune (2018–2019)
 - Rahul Sanghvi — Fergusson College, Pune (2018)
+  
 ---
   
 ## Opportunities
