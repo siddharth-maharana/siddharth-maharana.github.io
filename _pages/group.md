@@ -77,7 +77,7 @@ Over the next few years, I am looking for prospective PhD students to work on re
 
 - Instrumentation and technology development for future Extremely Large Telescopes, especially for direct imaging and characterisation of exoplanets.
 
-<Observations and science:>
+<Observations/science:>
 - Study of interstellar dust and magnetic fields, particularly using data from instruments developed by our group such as FiberPol.
 
 ---
