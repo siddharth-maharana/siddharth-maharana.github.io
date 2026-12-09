@@ -28,31 +28,14 @@ Students in the group have the opportunity to participate in every stage of an i
 
 > **Open positions:** Recruitment announcements will be posted here as positions become available. Prospective students are nevertheless encouraged to contact me to discuss potential opportunities.
 -->
-## Opportunities
+
+## Current Members
 
 ### PhD Students
 
-Over the next few years, I am looking for prospective PhD students to work on research projects in areas including:
-
-- Astronomical instrumentation
-  - Polarimetric methods
-  - Instrument design, including optical and optomechanical design
-  - Fiber-fed spectroscopy
-- Scientific software development, such as developing pipelines for converting raw instrument data to science ready results
-- Instrument control and automation
-- Instrument calibration
-- Interstellar dust and magnetic fields
-- Instrumentation and technology development for future Extremely Large Telescopes
-
-### Master's and Undergraduate Students
-One way to do a short 2-3 month summer project with me or other IUCAA academic members is via the [Vacations Student Program](https://www.iucaa.in/en/education/summer-winter-programmes/vacation-students-programme) held every year.
-
-Alternatively, if you are a student interested in working on your undegraduate/master's thesis project with me, please send me an email with a brief description of your interests and a copy of your CV. 
-
-> A note to students: I urge students contacting me for projects write the email in their own words.
-> Of late, I (like everyone else) am frequently receiving request for undergrad and master's project supervision written in a very AI like style. These emails almost always have the same style and content, and beyond being very off-putting, such an email is a singular reason for lack of response from my side. 
-
-## Current Members
+- Chris Dennison-Farrar (Dec 2026-: ) @ University of Cape Town/South African Astronomical Observatory
+  - Thesis Title: Development of Fibre-Fed Optical Spectropolarimetric Instrumentation and Scientific
+Applications in Astrophysics 
 
 ### Master's Students
 
@@ -77,3 +60,26 @@ Alternatively, if you are a student interested in working on your undegraduate/m
 - Neeraj Dapurkar — Fergusson College, Pune (2020)
 - Poorva Bhalerao — Cummins College, Pune (2018–2019)
 - Rahul Sanghvi — Fergusson College, Pune (2018)
+## Opportunities
+
+### PhD Students
+
+Over the next few years, I am looking for prospective PhD students to work on research projects in areas including:
+
+- Astronomical instrumentation
+  - Polarimetric methods
+  - Instrument design, including optical and optomechanical design
+  - Fiber-fed spectroscopy
+- Scientific software development, such as developing pipelines for converting raw instrument data to science ready results
+- Instrument control and automation
+- Instrument calibration
+- Interstellar dust and magnetic fields
+- Instrumentation and technology development for future Extremely Large Telescopes
+
+### Master's and Undergraduate Students
+One way to do a short 2-3 month summer project with me or other IUCAA academic members is via the [Vacations Student Program](https://www.iucaa.in/en/education/summer-winter-programmes/vacation-students-programme) held every year.
+
+Alternatively, if you are a student interested in working on your undegraduate/master's thesis project with me, please send me an email with a brief description of your interests and a copy of your CV. 
+
+> A note to students: I urge students contacting me for projects write the email in their own words.
+> Of late, I (like everyone else) am frequently receiving request for undergrad and master's project supervision written in a very AI like style. These emails almost always have the same style and content, and beyond being very off-putting, such an email is a singular reason for lack of response from my side. 
