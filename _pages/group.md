@@ -33,7 +33,7 @@ Students in the group have the opportunity to participate in every stage of an i
 
 ### PhD Students
 
-- Chris Dennison-Farrar (Dec 2026-  ) @ University of Cape Town/South African Astronomical Observatory
+- Chris Dennison-Farrar — University of Cape Town/South African Astronomical Observatory (Dec 2026-  ) 
   - Thesis Title: Development of Fibre-Fed Optical Spectropolarimetric Instrumentation and Scientific
 Applications in Astrophysics 
 
