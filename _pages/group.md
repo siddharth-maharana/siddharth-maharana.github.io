@@ -67,15 +67,17 @@ Students in the group have the opportunity to participate in every stage of an i
 ### PhD Students
 
 Over the next few years, I am looking for prospective PhD students to work on research projects in areas including:
-
+# Instrumentation: 
 - Astronomical instrumentation for 2-4 meter class telescopes spanning 
   - Instrument design, including optical and optomechanical design
   - Fiber-fed spectroscopy
   - Spectropolarimetric systems
   - Software development such as (A) pipelines for transforming instrument data to scientific results, (B) instrument performance simulators, (C) instrument control sofware.
 
-- Interstellar dust and magnetic fields
 - Instrumentation and technology development for future Extremely Large Telescopes, especially for direct imaging and characterisation of exoplanets.
+
+# Observations and science:
+- Interstellar dust and magnetic fields
 
 ### Master's and Undergraduate Students
 One way to do a short 2-3 month summer project with me or other IUCAA academic members is via the [Vacations Student Program](https://www.iucaa.in/en/education/summer-winter-programmes/vacation-students-programme) held every year.
