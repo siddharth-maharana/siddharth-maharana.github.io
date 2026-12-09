@@ -72,8 +72,7 @@ Over the next few years, I am looking for prospective PhD students to work on re
   - Instrument design, including optical and optomechanical design
   - Fiber-fed spectroscopy
   - Spectropolarimetric systems
-  - Scientific software development, such as developing pipelines for transforming instrument data to scientific results
-  - Instrument control and automation
+  - Software development such as (A) pipelines for transforming instrument data to scientific results, (B) instrument performance simulators, (C) instrument control sofware.
 
 - Interstellar dust and magnetic fields
 - Instrumentation and technology development for future Extremely Large Telescopes, especially for direct imaging and characterisation of exoplanets.
