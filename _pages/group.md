@@ -33,7 +33,7 @@ Students in the group have the opportunity to participate in every stage of an i
 
 ### PhD Students
 
-- Chris Dennison-Farrar (Dec 2026-: ) @ University of Cape Town/South African Astronomical Observatory
+- Chris Dennison-Farrar (Dec 2026-  ) @ University of Cape Town/South African Astronomical Observatory
   - Thesis Title: Development of Fibre-Fed Optical Spectropolarimetric Instrumentation and Scientific
 Applications in Astrophysics 
 
@@ -60,19 +60,21 @@ Applications in Astrophysics
 - Neeraj Dapurkar — Fergusson College, Pune (2020)
 - Poorva Bhalerao — Cummins College, Pune (2018–2019)
 - Rahul Sanghvi — Fergusson College, Pune (2018)
+---
+  
 ## Opportunities
 
 ### PhD Students
 
 Over the next few years, I am looking for prospective PhD students to work on research projects in areas including:
 
-- Astronomical instrumentation
-  - Polarimetric methods
+- Astronomical instrumentation for 2-4 meter class telescopes spanning 
   - Instrument design, including optical and optomechanical design
   - Fiber-fed spectroscopy
-- Scientific software development, such as developing pipelines for converting raw instrument data to science ready results
-- Instrument control and automation
-- Instrument calibration
+  - Spectropolarimetric systems
+  - Scientific software development, such as developing pipelines for transforming instrument data to scientific results
+  - Instrument control and automation
+
 - Interstellar dust and magnetic fields
 - Instrumentation and technology development for future Extremely Large Telescopes
 
