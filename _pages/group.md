@@ -77,7 +77,7 @@ Over the next few years, I am looking for prospective PhD students to work on re
 - Instrumentation and technology development for future Extremely Large Telescopes, especially for direct imaging and characterisation of exoplanets.
 
 # Observations and science:
-- Interstellar dust and magnetic fields
+- Study of interstellar dust and magnetic fields, particularly using data from instruments developed by our group such as FiberPol.
 
 ### Master's and Undergraduate Students
 One way to do a short 2-3 month summer project with me or other IUCAA academic members is via the [Vacations Student Program](https://www.iucaa.in/en/education/summer-winter-programmes/vacation-students-programme) held every year.
